@@ -120,6 +120,8 @@ A repository for publicly/freely available Natural Language Processing (NLP) dat
 
 - [IWSLT 2021 Speech Translation](https://drive.google.com/file/d/1lhifoEY0Kzj6s11W_taKoVW_mAvzzZ04/view): Speech translation datasets for Swahili - English and Congolese Swahili-French.
 
+- [mGhana-ST](https://huggingface.co/datasets/adwumatech-ai/mghana-st): A speech translation dataset pairing Akuapem Twi, Asante Twi, Fante, Ga and Ewe audio with English translations.
+
 ## Monolingual Data
 - [Swahili Language Modeling](https://zenodo.org/record/3553423#.YLYPPNgzaUk): A Swahili dataset for language modeling and additional datasets for [Swahili Syllabic Alphabet](https://zenodo.org/record/3544180#.YLYQoNgzaUk) and [Swahili Word Analogy](https://zenodo.org/record/3529878#.YLYQx9gzaUk).
 
